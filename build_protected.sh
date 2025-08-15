@@ -19,4 +19,4 @@ fi
 
 node "$SCRIPT_DIR/build_protected_html.mjs" "$IN_HTML" "$OUT_HTML"
 
-
+# Daniel Ostrow 2025 <dostrowh@gmail.com>

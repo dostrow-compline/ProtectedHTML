@@ -1,3 +1,5 @@
+// Daniel Ostrow 2025 <dostrowh@gmail.com>
+
 import fs from 'node:fs/promises';
 import crypto from 'node:crypto';
 import path from 'node:path';
